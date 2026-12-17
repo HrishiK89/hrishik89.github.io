@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hrishik Manoj’s portfolio in applied data science and machine learning.">
+  <title>Hrishik Manoj | Data Science Portfolio</title>
+  <link rel="stylesheet" href="style.css?v=21">
+  <script src="motion.js?v=10" defer></script>
+</head>
+<body>
+  <a class="skip" href="#about">Skip to About Me</a>
+  <div class="opening" aria-hidden="true">
+    <div class="opening-title">
+      <span>Hrishik Manoj</span>
+      <span>Data science &amp; machine learning</span>
+    </div>
+  </div>
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="Main navigation">
+      <a class="brand" href="#home">HRISHIK<span>.</span></a>
+      <div class="nav-links"><a href="#about">About</a><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#credentials">Certifications</a><a href="#contact">Contact</a></div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-shapes" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow enter">Hrishik Manoj · M.Tech. Data Science</p>
+          <p class="eyebrow enter role-line">
+            <span class="role-description">Data Scientist, Applied ML Engineer, NLP Practitioner, and Network Data Analyst</span>
+            <span class="role-text" aria-hidden="true">Data Scientist</span><span class="role-caret" aria-hidden="true"></span>
+          </p>
+          <h1 id="hero-title"><span class="enter">Applied</span><span class="enter accent">machine learning.</span></h1>
+          <p class="hero-description enter">I build and evaluate models for customer churn, trust networks, and text classification.</p>
+          <div class="actions enter">
+            <a class="button primary" href="#work">Explore projects</a>
+            <a class="button secondary" href="assets/HrishikManoj_Resume_1.pdf" download>Download résumé</a>
+          </div>
+        </div>
+        <figure class="hero-art">
+          <img src="assets/hrishik-suit.webp" alt="Hrishik Manoj in a light gray blazer" width="768" height="768">
+        </figure>
+      </div>
+    </section>
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="wrap about-inner reveal">
+        <div>
+          <p class="eyebrow">01 / Biography</p>
+          <h2 id="about-title">About Me</h2>
+          <p class="about-name">Hrishik Manoj</p>
+        </div>
+        <div class="about-copy">
+          <p class="about-lead">I’m pursuing an M.Tech. in Data Science at Amrita Vishwa Vidyapeetham. I earned my B.Tech. in Computer Science and Engineering at VIT Andhra Pradesh, with a specialization in cybersecurity.</p>
+          <p>During my SmartInternz externship, I used IBM QRadar to explore threat detection and security monitoring. Building a deep learning model for tweet classification drew me toward data science. I wanted to understand what neural networks could learn from raw text and how those patterns could inform predictions.</p>
+          <p>I’ve also worked on an IoT waste management system and a MERN app for anonymous, traceable data sharing. I hold the Google Cloud Digital Leader certification.</p>
+          <p class="about-goal">I want to build models that make useful predictions and keep security and reliability in view.</p>
+          <a class="text-link" href="assets/HrishikManoj_Resume_1.pdf" download>Download my résumé</a>
+        </div>
+      </div>
+    </section>
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="wrap work-inner">
+        <div class="section-heading reveal"><p class="eyebrow">02 / Selected work</p><h2 id="work-title">Three ML case studies</h2></div>
+        <div class="timeline" aria-labelledby="timeline-title">
+          <h3 id="timeline-title" class="eyebrow">Project timeline</h3>
+          <ol class="timeline-list">
+            <li class="timeline-entry">
+              <p class="eyebrow reveal"><time datetime="2026-07">July 2026</time> – <time datetime="2026-11">November 2026</time></p>
+              <a class="timeline-link reveal" href="#banking">Banking Customer Retention</a>
+            </li>
+            <li class="timeline-entry">
+              <p class="eyebrow reveal"><time datetime="2026-07">July 2026</time> – <time datetime="2026-11">November 2026</time></p>
+              <a class="timeline-link reveal" href="#bitcoin">Polarization &amp; Changepoints in Signed Graphs</a>
+            </li>
+            <li class="timeline-entry">
+              <p class="eyebrow reveal"><time datetime="2024-12">December 2024</time> – <time datetime="2025-05">May 2025</time></p>
+              <a class="timeline-link reveal" href="#tweets">Bot vs. Human Tweet Classification</a>
+            </li>
+          </ol>
+        </div>
+        <article class="project" id="banking">
+          <div class="project-intro reveal">
+            <p class="eyebrow">Project // 01 <span class="project-category">Predictive modeling</span></p>
+            <h3>Banking Customer Retention</h3>
+            <p class="project-subtitle">Predicting churn from account balances and transaction activity</p>
+            <div class="project-explanation">
+              <h4>The Challenge</h4>
+              <p>Only 18.53% of the 28,382 customers had churned. A model could score well on accuracy while missing many of the customers a retention team would want to contact.</p>
+              <h4>The Solution</h4>
+              <p>I compared class-weighted Logistic Regression and Random Forest, engineered features from balances and transactions, and tuned the models with stratified cross-validation. I selected the model and classification threshold on validation data before reporting final test metrics.</p>
+            </div>
+            <a class="button repository" href="https://github.com/HrishiK89/applied-ml-projects/tree/main/bank-customer-retention">GitHub Repository</a>
+          </div>
+          <div class="project-grid panel reveal">
+            <div class="project-panel-group">
+              <h4>Test metrics</h4>
+              <p class="model">Tuned Random Forest · 5,677 test records</p>
+              <dl class="metrics">
+                <div><dt>ROC-AUC</dt><dd>0.8353</dd></div>
+                <div><dt>Accuracy</dt><dd>84.16%</dd></div>
+                <div><dt>Churn recall</dt><dd>59.98%</dd></div>
+              </dl>
+              <details class="chart">
+                <summary>View notebook chart</summary>
+                <a href="assets/bank.png"><img src="assets/bank.png" alt="Confusion matrix for the tuned Random Forest" loading="lazy"></a>
+              </details>
+            </div>
+            <div class="project-panel-group">
+              <h4>Pipeline</h4>
+              <ol class="pipeline">
+                <li>Split customer records into training, validation, and test sets</li>
+                <li>Engineer balance and transaction features</li>
+                <li>Fit preprocessing on the training split and apply class weighting</li>
+                <li>Tune models with stratified cross-validation</li>
+                <li>Select the model and threshold on validation data</li>
+                <li>Evaluate on the test split</li>
+              </ol>
+            </div>
+            <div class="project-panel-group">
+              <h4>Tech stack</h4>
+              <ul class="tech-stack">
+                <li>Python</li>
+                <li>pandas</li>
+                <li>NumPy</li>
+                <li>scikit-learn</li>
+                <li>Matplotlib</li>
+              </ul>
+            </div>
+          </div>
+          <p class="takeaway reveal">Tuning lifted churn recall from 37.17% to 59.98%. Logistic Regression caught more churners (68.54%) with lower precision (44.45% vs. 56.90%).</p>
+        </article>
+        <article class="project project-reversed" id="bitcoin">
+          <div class="project-intro reveal">
+            <p class="eyebrow">Project // 02 <span class="project-category">Network analysis</span></p>
+            <h3>Polarization &amp; Changepoints in Signed Graphs</h3>
+            <p class="project-subtitle">Changepoint analysis and prediction in a signed rating network</p>
+            <div class="project-explanation">
+              <h4>The Challenge</h4>
+              <p>Negative ratings made up about 10% of the 35,592 interactions. I needed to assess whether shifts in monthly distrust held across changepoint settings and test whether past ratings could help predict later ones.</p>
+              <h4>The Solution</h4>
+              <p>I used PELT to analyze monthly distrust and average ratings across several penalties. For prediction, I built a signed graph from the earliest 60% of interactions, derived rating-history features and SVD embeddings, then trained and tested the models on separate, later time blocks.</p>
+            </div>
+            <a class="button repository" href="https://github.com/HrishiK89/applied-ml-projects/tree/main/signed-graph-polarization">GitHub Repository</a>
+          </div>
+          <div class="project-grid panel reveal">
+            <div class="project-panel-group">
+              <h4>Test metrics</h4>
+              <p class="model">Tuned Random Forest · 7,119 later ratings</p>
+              <dl class="metrics">
+                <div><dt>ROC-AUC</dt><dd>0.702</dd></div>
+                <div><dt>Average precision</dt><dd>0.384</dd></div>
+                <div><dt>Distrust recall</dt><dd>32.6%</dd></div>
+              </dl>
+              <details class="chart">
+                <summary>View notebook chart</summary>
+                <a href="assets/network.png"><img src="assets/network.png" alt="Monthly share of negative ratings on the Bitcoin OTC network" loading="lazy"></a>
+              </details>
+            </div>
+            <div class="project-panel-group">
+              <h4>Pipeline</h4>
+              <ol class="pipeline">
+                <li>Order the signed ratings by timestamp</li>
+                <li>Aggregate monthly ratings and compare PELT penalties</li>
+                <li>Build a signed graph from the earliest 60% of ratings</li>
+                <li>Extract user rating histories and SVD features from the graph</li>
+                <li>Train and tune models on the next 20%</li>
+                <li>Evaluate on the final 20%</li>
+              </ol>
+            </div>
+            <div class="project-panel-group">
+              <h4>Tech stack</h4>
+              <ul class="tech-stack">
+                <li>Python</li>
+                <li>pandas</li>
+                <li>SciPy</li>
+                <li>scikit-learn</li>
+                <li>ruptures</li>
+              </ul>
+            </div>
+          </div>
+          <p class="takeaway reveal">The selected PELT penalty detected zero changepoints. Lower penalties found candidate shifts. For sign prediction, average precision rose from 0.154 for the majority-class baseline to 0.384 for Random Forest.</p>
+        </article>
+        <article class="project" id="tweets">
+          <div class="project-intro reveal">
+            <p class="eyebrow">Project // 03 <span class="project-category">Natural language processing</span></p>
+            <h3>Bot vs. Human Tweet Classification</h3>
+            <p class="project-subtitle">Text classification on tweets from accounts labeled bot or human</p>
+            <div class="project-explanation">
+              <h4>The Challenge</h4>
+              <p>The models had to classify short tweets using text alone. I also wanted to see whether more complex architectures improved accuracy and whether their validation curves showed overfitting.</p>
+              <h4>The Solution</h4>
+              <p>I fit a tokenizer on training tweets and compared a stacked LSTM, a bidirectional LSTM, and a CNN–LSTM using learned word embeddings. The stacked LSTM scored highest on the supplied test split, and I integrated the saved model and tokenizer into a Flask prototype.</p>
+            </div>
+            <a class="button repository" href="https://github.com/HrishiK89/Bot-Detection-using-Machine-Learning">GitHub Repository</a>
+          </div>
+          <div class="project-grid panel reveal">
+            <div class="project-panel-group">
+              <h4>Test accuracy by model</h4>
+              <p class="model">Stacked LSTM, BiLSTM, and CNN–LSTM · 2,558 test tweets</p>
+              <dl class="metrics">
+                <div><dt>Stacked LSTM</dt><dd>71.74%</dd></div>
+                <div><dt>Bidirectional LSTM</dt><dd>71.38%</dd></div>
+                <div><dt>CNN–LSTM</dt><dd>70.95%</dd></div>
+              </dl>
+              <details class="chart">
+                <summary>View notebook chart</summary>
+                <a href="assets/tweets.png"><img src="assets/tweets.png" alt="Training and validation learning curves for the stacked LSTM" loading="lazy"></a>
+              </details>
+            </div>
+            <div class="project-panel-group">
+              <h4>Pipeline</h4>
+              <ol class="pipeline">
+                <li>Clean tweet text and encode account labels</li>
+                <li>Fit the tokenizer on training tweets</li>
+                <li>Pad or truncate sequences to 50 tokens</li>
+                <li>Train three models with learned word embeddings</li>
+                <li>Compare test accuracy and validation curves</li>
+                <li>Connect the saved LSTM and tokenizer to a Flask prototype</li>
+              </ol>
+            </div>
+            <div class="project-panel-group">
+              <h4>Tech stack</h4>
+              <ul class="tech-stack">
+                <li>Python</li>
+                <li>pandas</li>
+                <li>TensorFlow</li>
+                <li>Keras</li>
+                <li>Flask</li>
+              </ul>
+            </div>
+          </div>
+          <p class="takeaway reveal">The stacked LSTM overfit, and all 40 test accounts also appeared in training. The scores measure performance on held-out tweets from familiar accounts.</p>
+        </article>
+      </div>
+    </section>
+    <section class="toolkit" id="skills" aria-labelledby="skills-title">
+      <div class="wrap toolkit-inner">
+        <div class="section-heading reveal">
+          <p class="eyebrow">03 / Architecture &amp; Syntax</p>
+          <h2 id="skills-title">Technical Toolkit</h2>
+          <p class="toolkit-lead">The methods and tools I use for predictive modeling, text classification, network analysis, and software development.</p>
+        </div>
+        <div class="toolkit-grid">
+          <article class="panel toolkit-card reveal">
+            <h3><span class="eyebrow" aria-hidden="true">01 //</span> Machine Learning</h3>
+            <ul class="tech-stack">
+              <li>Scikit-learn</li>
+              <li>Logistic regression</li>
+              <li>Random forests</li>
+              <li>Feature engineering</li>
+              <li>Class imbalance handling</li>
+              <li>Cross-validation</li>
+              <li>Hyperparameter tuning</li>
+            </ul>
+          </article>
+          <article class="panel toolkit-card reveal">
+            <h3><span class="eyebrow" aria-hidden="true">02 //</span> Deep Learning &amp; NLP</h3>
+            <ul class="tech-stack">
+              <li>TensorFlow &amp; Keras</li>
+              <li>Text classification</li>
+              <li>Text preprocessing &amp; tokenization</li>
+              <li>Word embeddings</li>
+              <li>LSTM &amp; bidirectional LSTM</li>
+              <li>CNN–LSTM</li>
+            </ul>
+          </article>
+          <article class="panel toolkit-card reveal">
+            <h3><span class="eyebrow" aria-hidden="true">03 //</span> Network &amp; Time Series Analysis</h3>
+            <ul class="tech-stack">
+              <li>Signed networks</li>
+              <li>SciPy sparse matrices</li>
+              <li>Truncated SVD</li>
+              <li>Node embeddings</li>
+              <li>PELT changepoint detection</li>
+              <li>Chronological validation</li>
+            </ul>
+          </article>
+          <article class="panel toolkit-card reveal">
+            <h3><span class="eyebrow" aria-hidden="true">04 //</span> Data Analysis &amp; Visualization</h3>
+            <ul class="tech-stack">
+              <li>Python</li>
+              <li>pandas &amp; NumPy</li>
+              <li>Exploratory data analysis</li>
+              <li>Data cleaning</li>
+              <li>Statistical analysis</li>
+              <li>Matplotlib &amp; Seaborn</li>
+            </ul>
+          </article>
+          <article class="panel toolkit-card reveal">
+            <h3><span class="eyebrow" aria-hidden="true">05 //</span> Software, Cloud &amp; Security</h3>
+            <ul class="tech-stack">
+              <li>Flask</li>
+              <li>MERN stack</li>
+              <li>SQL &amp; PostgreSQL</li>
+              <li>Git &amp; GitHub</li>
+              <li>IBM QRadar</li>
+              <li>Google Cloud Digital Leader</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="education" id="education" aria-labelledby="education-title">
+      <div class="wrap education-inner">
+        <div class="section-heading reveal">
+          <p class="eyebrow">04 / Education</p>
+          <h2 id="education-title">Academic Background</h2>
+        </div>
+        <div class="education-list">
+          <article class="panel education-card reveal">
+            <p class="eyebrow"><time datetime="2026">2026</time> – <time datetime="2028">2028</time> · In progress</p>
+            <h3>M.Tech. in Data Science</h3>
+            <p class="education-school">Amrita Vishwa Vidyapeetham</p>
+            <p class="education-location">Coimbatore, Tamil Nadu</p>
+          </article>
+          <article class="panel education-card reveal">
+            <p class="eyebrow"><time datetime="2021">2021</time> – <time datetime="2025">2025</time></p>
+            <h3>B.Tech. in Computer Science and Engineering</h3>
+            <p class="education-school">Vellore Institute of Technology, Andhra Pradesh</p>
+            <p class="education-location">Amaravati, Andhra Pradesh</p>
+            <p class="education-detail">Cyber Security specialization · 8.18 CGPA</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="credentials" id="credentials" aria-labelledby="credentials-title">
+      <div class="wrap credentials-inner">
+        <div class="section-heading reveal">
+          <p class="eyebrow">05 / Accreditations</p>
+          <h2 id="credentials-title">Verified Competence</h2>
+        </div>
+        <article class="panel credential-card reveal">
+          <div>
+            <p class="eyebrow">Google Cloud</p>
+            <h3>Cloud Digital Leader</h3>
+          </div>
+          <a class="button secondary" href="assets/google-cloud-digital-leader.pdf" target="_blank" rel="noopener">View certificate</a>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer id="contact" aria-labelledby="contact-title">
+    <div class="wrap contact-inner">
+      <div class="contact-copy reveal">
+        <p class="eyebrow">06 / Contact</p>
+        <h2 id="contact-title">Let’s connect</h2>
+        <p class="contact-intro">Reach out to discuss data science opportunities, collaborations, or questions about my projects.</p>
+        <dl class="contact-details">
+          <div>
+            <dt>Email</dt>
+            <dd><a id="contact-email" href="mailto:hrishikmanoj2003@gmail.com">hrishikmanoj2003@gmail.com</a></dd>
+          </div>
+          <div>
+            <dt>Telephone</dt>
+            <dd><a href="tel:+918347136133">+91 83471 36133</a></dd>
+          </div>
+          <div>
+            <dt>Socials</dt>
+            <dd class="contact-socials">
+              <a class="contact-social" href="https://www.linkedin.com/in/hrishik-manoj-520b3a224/">LinkedIn</a>
+              <a class="contact-social" href="https://github.com/HrishiK89">GitHub</a>
+              <a class="contact-social" href="https://www.instagram.com/cyypheerr/">Instagram</a>
+            </dd>
+          </div>
+        </dl>
+      </div>
+      <form class="contact-form reveal" id="contact-form" aria-label="Contact message">
+        <label for="contact-name">Name</label>
+        <input id="contact-name" name="name" autocomplete="name" maxlength="100" required>
+        <label for="contact-reply">Email</label>
+        <input id="contact-reply" name="email" type="email" autocomplete="email" maxlength="254" required>
+        <label for="contact-message">Message</label>
+        <textarea id="contact-message" name="message" rows="4" maxlength="1500" required></textarea>
+        <button class="button primary" type="submit" aria-describedby="contact-form-note" disabled>Send message</button>
+        <p class="contact-form-note" id="contact-form-note">Opens a draft in your email app.</p>
+      </form>
+    </div>
+  </footer>
+</body>
+</html>
